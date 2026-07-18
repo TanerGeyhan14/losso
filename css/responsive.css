@@ -55,6 +55,10 @@ padding-left: 0;
 
 @media (max-width: 767px) {
 
+  body {
+    background: linear-gradient(180deg, #fff8f2 0%, #fff5eb 50%, #fff3e8 100%);
+  }
+
   .about_section .detail-box,
   .book_section .form_container {
     margin-bottom: 45px;
@@ -66,16 +70,16 @@ padding-left: 0;
 
   /* Keep hero and offer boxes stacked and compact on mobile */
   .offer_section {
-    background: rgba(255, 255, 255, 0.92);
-    box-shadow: 0 18px 40px rgba(82, 42, 8, 0.08);
+    background: rgba(255, 255, 255, 0.98);
+    box-shadow: 0 14px 34px rgba(82, 42, 8, 0.06);
   }
 
   .offer_section .box {
     flex-direction: column;
     text-align: center;
     padding: 18px;
-    background: linear-gradient(180deg, #ffffff 0%, #fef6ee 100%);
-    box-shadow: 0 18px 35px rgba(75, 38, 10, 0.08);
+    background: #ffffff;
+    box-shadow: 0 14px 32px rgba(75, 38, 10, 0.06);
   }
 
   .offer_section .box .img-box {
@@ -86,22 +90,29 @@ padding-left: 0;
 
   .hero-box {
     padding: 16px;
-    background: linear-gradient(135deg, rgba(255, 249, 239, 0.98), rgba(255, 237, 214, 0.98));
-    border-color: rgba(255, 190, 51, 0.18);
+    background: #fff9f3;
+    border-color: rgba(255, 190, 51, 0.12);
   }
 
   .heading_container h2 {
     font-size: 22px;
+    color: #3e2b21;
   }
 
   .food_section .box {
-    background: linear-gradient(180deg, #ffffff 0%, #fff7ee 100%);
-    border-color: rgba(255, 190, 51, 0.16);
-    box-shadow: 0 22px 45px rgba(93, 47, 12, 0.07);
+    background: #ffffff;
+    border-color: rgba(255, 190, 51, 0.12);
+    box-shadow: 0 16px 36px rgba(93, 47, 12, 0.05);
   }
 
   .food_section .box .img-box {
     height: 180px;
+  }
+
+  .food_section .filters_menu li {
+    background-color: #ffffff;
+    border-color: rgba(255, 190, 51, 0.14);
+    color: #5f4532;
   }
 }
 
