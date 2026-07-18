@@ -36,6 +36,21 @@ padding-left: 0;
     margin-right: 0;
     margin-bottom: 15px;
   }
+
+  /* Ensure new hero and heading styles remain effective on tablet */
+  .heading_container h2 {
+    font-size: 28px;
+  }
+  .hero-box {
+    padding: 20px;
+  }
+  .offer_section {
+    padding-bottom: 28px;
+    border-radius: 18px;
+  }
+  .food_section .box .img-box {
+    height: 200px;
+  }
 }
 
 @media (max-width: 767px) {
@@ -49,14 +64,29 @@ padding-left: 0;
     flex-direction: column-reverse;
   }
 
+  /* Keep hero and offer boxes stacked and compact on mobile */
   .offer_section .box {
-    flex-direction: row;
-    text-align: left;
+    flex-direction: column;
+    text-align: center;
+    padding: 18px;
   }
 
   .offer_section .box .img-box {
-    margin-right: 15px;
-    margin-bottom: 0;
+    margin-right: 0;
+    margin-bottom: 12px;
+    height: 160px;
+  }
+
+  .hero-box {
+    padding: 16px;
+  }
+
+  .heading_container h2 {
+    font-size: 22px;
+  }
+
+  .food_section .box .img-box {
+    height: 180px;
   }
 }
 
